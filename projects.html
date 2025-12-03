@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Daniel Jimenez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">DJ</div>
+        <div>
+          <div class="name">Daniel Jimenez</div>
+          <div class="role">Data Engineer</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <h3>Projects</h3>
+      <div style="margin-top:12px">
+        <div class="project-card card" style="margin-bottom:12px">
+          <div class="project-title">Event-driven Analytics Platform (GCP)</div>
+          <p class="project-desc">Full production pipeline: Pub/Sub → Cloud Run → Enrichment services → BigQuery. Terraform-managed infra, CI/CD, monitoring & alerting. See code: <a href="https://github.com/ElTacu" target="_blank">github.com/ElTacu</a></p>
+          <p style="margin:8px 0 0 0;color:var(--muted)">Tech: Cloud Run, Pub/Sub, BigQuery, Terraform, Python</p>
+        </div>
+
+        <div class="project-card card" style="margin-bottom:12px">
+          <div class="project-title">Batch Analytics DAG (Airflow)</div>
+          <p class="project-desc">Designed DAG patterns with sensors, branching, and retries to orchestrate ETL and ML model training. Prepared Airflow DAG examples for deployment on Cloud Composer.</p>
+          <p style="margin:8px 0 0 0;color:var(--muted)">Tech: Airflow (DAG design), BigQuery, Cloud Storage, Python</p>
+        </div>
+
+        <div class="project-card card" style="margin-bottom:12px">
+          <div class="project-title">Streaming Ingest (Kafka → Databricks → BigQuery)</div>
+          <p class="project-desc">Prototype streaming ingestion with Kafka, processing in Databricks/Spark, and loading into BigQuery for near-real-time analytics.</p>
+          <p style="margin:8px 0 0 0;color:var(--muted)">Tech: Kafka, Databricks, Spark, BigQuery</p>
+        </div>
+
+        <div class="project-card card" style="margin-bottom:12px">
+          <div class="project-title">Forecast Model Optimization</div>
+          <p class="project-desc">Rewrote core forecasting routines in vectorized Python and optimized data structures to reduce runtime by 90% for modeling workflows.</p>
+          <p style="margin:8px 0 0 0;color:var(--muted)">Tech: Python, Pandas, SQL</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © Daniel Jimenez — <a href="index.html">Home</a>
+    </footer>
+  </div>
+</body>
+</html>
